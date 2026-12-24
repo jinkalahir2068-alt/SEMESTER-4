@@ -1,0 +1,32 @@
+<!--Demonstrate JavaScript built-in functions and form validation using simple 
+conditions and regular expressions (Regex). Validate a name and mobile number.-->
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <form onsubmit="return validate()">
+            <label>name: </label>
+            <input type="text" id="name">
+            <label>number: </label>
+            <input type="tel" id="number">
+            <button type="submit">submit</button>
+        </form>
+         <script>
+           const name = document.getElementById("name");
+           const num = document.getElementById("number");
+           const nameRegex = /^[a-zA-Z]+$/;
+           const ptr2 = /[0-9]{10}/;
+           function validate(){
+            if(!nameRegex.test(name)){
+                console.log("name is correct");
+            }
+            if(!ptr2.test(num))
+            {
+                console.log("number is correct");
+            }
+           }
+           validate(name);
+        </script>
+    </body>
+</html>

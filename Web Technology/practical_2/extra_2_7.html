@@ -1,0 +1,34 @@
+<!--Write jQuery code to toggle the visibility of the additional content when an item 
+is clicked, providing an accordion effect-->
+<!DOCTYPE html>
+<html>
+    <head>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    </head>
+    <body>
+        <p>Click on the item below to toggle the visibility of the additional content:</p>
+        <div class="accordion">
+            <h3>Item 1</h3>
+            <div class="content">
+                <p>This is the additional content for Item 1.</p>
+            </div>
+            <h3>Item 2</h3>
+            <div class="content">
+                <p>This is the additional content for Item 2.</p>
+            </div>
+            <h3>Item 3</h3>
+            <div class="content">
+                <p>This is the additional content for Item 3.</p>
+            </div>
+        </div>
+        <script>
+            $(document).ready(function() {
+                $(".content").hide(); 
+                $(".accordion h3").click(function() {
+                    $(this).next(".content").slideToggle(); 
+                    $(".content").not($(this).next()).slideUp();
+                });
+            });
+        </script>
+    </body>
+</html>
