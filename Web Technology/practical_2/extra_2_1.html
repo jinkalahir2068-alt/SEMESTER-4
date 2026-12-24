@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <h1 id="heading">hello world</h1>
+        <button id="btn1">change text</button>
+        <button id="btn2">change background</button>
+         <script>
+           const heading = document.getElementById("heading");
+           const btn1= document.getElementById("btn1");
+           const btn2= document.getElementById("btn2");
+           btn1.onmousedown("click",()=>{
+            document.body.innerHTML = "<h1>can you see the magic</h1>"
+           });
+            btn2.onkeydown("click",()=>{
+            document.body.style.backgroundColor= "pink";
+           });
+        </script>
+    </body>
+</html>
